@@ -7,7 +7,7 @@ const path = require("node:path");
 const powhash = require("..");
 
 const U512_MAX = (1n << 512n) - 1n;
-const toBigInt = (buf) => BigInt("0x" + buf.toString("hex"));
+const toBigInt = (buf) => BigInt(`0x${buf.toString("hex")}`);
 
 function readVectors() {
   return fs.readFileSync(path.join(__dirname, "qpow_vectors.txt"), "utf8")
